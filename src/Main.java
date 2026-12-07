@@ -1,12 +1,17 @@
 import leetcode_problems.binary_tree_leetcode_problems.TreeNode;
+import non_leetcode_problems.heap_non_leetcode_problems.MinCostToConnectRopes;
 import util.UtilClass;
 
 public class Main {
 	public static void main(String[] args) {
-		String[] treeArr = {"1","2","N","N","3","4","N","N","5","N","N"};
-		TreeNode root = UtilClass.convertArrayToBinaryTree(treeArr);
-		System.out.println(root);
-		System.out.println(UtilClass.convertBinaryTreeToArray(root));
+		MinCostToConnectRopes mcr = new MinCostToConnectRopes();
+		int[] ropes = {4,3,2,6};
+		System.out.println(mcr.minCost(ropes));
+		
+//		String[] treeArr = {"1","2","N","N","3","4","N","N","5","N","N"};
+//		TreeNode root = UtilClass.convertArrayToBinaryTree(treeArr);
+//		System.out.println(root);
+//		System.out.println(UtilClass.convertBinaryTreeToArray(root));
 		
 //		LC424_LongestRepeatingCharacterReplacement lc424 = new LC424_LongestRepeatingCharacterReplacement();
 //		System.out.println(lc424.characterReplacement("AAAB", 0));
