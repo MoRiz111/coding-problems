@@ -1,6 +1,10 @@
 package util;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import leetcode_problems.binary_tree_leetcode_problems.TreeNode;
+import leetcode_problems.linked_list_leetcode_problems.ListNode;
 
 public class UtilClass {
 	public static TreeNode convertArrayToBinaryTree(String[] input) {
@@ -45,6 +49,17 @@ public class UtilClass {
     		sb.append("N,");
     	}
     }
+	
+	public static List<Integer> getListFromlinkedList(ListNode cur) {
+		List<Integer> res = new ArrayList<>();
+		
+		while (cur != null) {
+			res.add(cur.val);
+			cur = cur.next;
+		}
+		
+		return res;
+	}
 
 //	public TreeNode convertArrayToBinaryTreeIterative(Integer[] input) {
 //		int len = input.length;

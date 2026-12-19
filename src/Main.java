@@ -1,12 +1,27 @@
-import leetcode_problems.binary_tree_leetcode_problems.TreeNode;
-import non_leetcode_problems.heap_non_leetcode_problems.MinCostToConnectRopes;
+import java.util.Arrays;
+import java.util.List;
+
+import leetcode_problems.linked_list_leetcode_problems.ListNode;
+import leetcode_problems.sliding_window_leetcode_problems.sliding_window_lc_nc_150.LC567_PermuatationInString;
+import non_leetcode_problems.linked_list_non_leetcode_problems.RemoveAllOccuranceOfAValueAndAppendAnotherInLinkedList;
 import util.UtilClass;
 
 public class Main {
 	public static void main(String[] args) {
-		MinCostToConnectRopes mcr = new MinCostToConnectRopes();
-		int[] ropes = {4,3,2,6};
-		System.out.println(mcr.minCost(ropes));
+		LC567_PermuatationInString lc567 = new LC567_PermuatationInString();
+		System.out.println(lc567.checkInclusionMostEfficient("abc", "bbbca"));
+		
+//		RemoveAllOccuranceOfAValueAndAppendAnotherInLinkedList pay1 = 
+//				new RemoveAllOccuranceOfAValueAndAppendAnotherInLinkedList();
+//		List<Integer> nums = Arrays.asList(6,0,6); //1,2,6,3,4,5,6
+//		int removeVal = 6;
+//		int addVal = 7;
+//		ListNode res = pay1.removeAllOccuranceOfAValueAndAppendAnotherInLinkedList(nums, removeVal, addVal);
+//		System.out.println(UtilClass.getListFromlinkedList(res));
+		
+//		MinCostToConnectRopes mcr = new MinCostToConnectRopes();
+//		int[] ropes = {4,3,2,6};
+//		System.out.println(mcr.minCost(ropes));
 		
 //		String[] treeArr = {"1","2","N","N","3","4","N","N","5","N","N"};
 //		TreeNode root = UtilClass.convertArrayToBinaryTree(treeArr);
