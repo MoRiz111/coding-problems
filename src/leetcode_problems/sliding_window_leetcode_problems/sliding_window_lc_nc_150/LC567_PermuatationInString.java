@@ -119,6 +119,7 @@ public class LC567_PermuatationInString {
 		return isBothArrayEqual(freq1, freq2);
     }
     
+    //Instead of this, could just use : Arrays.equals(arr1, arr2)
 	private boolean isBothArrayEqual(int[] arr1, int[] arr2) {
 		if (arr1.length != arr2.length) {
 			return false;
