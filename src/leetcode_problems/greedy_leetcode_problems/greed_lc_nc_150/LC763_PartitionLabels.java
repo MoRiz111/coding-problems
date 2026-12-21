@@ -5,13 +5,13 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-/**
- * Greedy
- * TC - O(N)
- * SC - O(26) -> O(1)
- */
 public class LC763_PartitionLabels {
-    public List<Integer> partitionLabels(String s) {
+	/**
+	 * Greedy
+	 * TC - O(N)
+	 * SC - O(26) -> O(1)
+	 */
+    public List<Integer> partitionLabelsold(String s) {
     	List<Integer> res = new ArrayList<>();
     	Set<Character> pending = new HashSet<>();
     	int[] freq = new int[26];
