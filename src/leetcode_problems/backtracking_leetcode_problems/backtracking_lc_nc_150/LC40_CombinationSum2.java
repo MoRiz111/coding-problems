@@ -19,6 +19,7 @@ public class LC40_CombinationSum2 {
     private void backtracking(int[] candidates, int target, int ind, int sum, List<Integer> curList, Set<List<Integer>> res) {
     	if (sum == target) {
     		res.add(new ArrayList<>(curList));
+    		//return should be added here
     	}
     	
     	if (sum > target || ind >= candidates.length) {

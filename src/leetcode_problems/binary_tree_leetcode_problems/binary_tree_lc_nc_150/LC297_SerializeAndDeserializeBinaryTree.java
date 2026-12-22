@@ -3,6 +3,12 @@ package leetcode_problems.binary_tree_leetcode_problems.binary_tree_lc_nc_150;
 import leetcode_problems.binary_tree_leetcode_problems.TreeNode;
 
 public class LC297_SerializeAndDeserializeBinaryTree {
+	/**
+	 * DFS - Preorder Binary Tree Traversal
+	 * TC - O(N)
+	 * SC - O(H) -> O(logN) (as height = logN for balanced binary tree),
+	 *              but for worst case skewed tree - SC - O(N)
+	 */
     // Encodes a tree to a single string.
     public String serialize(TreeNode root) {
     	if (root == null) {
@@ -32,6 +38,11 @@ public class LC297_SerializeAndDeserializeBinaryTree {
     	}
     }
 
+	/**
+	 * DFS - Preorder Binary Tree Traversal
+	 * TC - O(N)
+	 * SC - O(N) - split array
+	 */
     // Decodes your encoded data to tree.
     public TreeNode deserialize(String data) {
         String[] arr = data.split(",");

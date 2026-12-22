@@ -1,16 +1,21 @@
 import java.util.Arrays;
 import java.util.List;
 
-import leetcode_problems.linked_list_leetcode_problems.ListNode;
-import leetcode_problems.sliding_window_leetcode_problems.sliding_window_lc_nc_150.LC424_LongestRepeatingCharacterReplacement;
-import leetcode_problems.sliding_window_leetcode_problems.sliding_window_lc_nc_150.LC567_PermuatationInString;
-import non_leetcode_problems.linked_list_non_leetcode_problems.RemoveAllOccuranceOfAValueAndAppendAnotherInLinkedList;
-import util.UtilClass;
+import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.Interval;
+import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.LC253_MeetingRooms2;
 
 public class Main {
 	public static void main(String[] args) {
-		LC424_LongestRepeatingCharacterReplacement lc424 = new LC424_LongestRepeatingCharacterReplacement();
-		System.out.println(lc424.characterReplacement("ABCDE", 1));
+		LC253_MeetingRooms2 lc253 = new LC253_MeetingRooms2();
+		List<Interval> intervals = Arrays.asList(new Interval(0,40), new Interval(5,10), new Interval(15,20));
+		System.out.println(lc253.minMeetingRoomsEff(intervals));
+		
+//		String[] tree = {"1","2", "3", "4", "N", "7", "N"};
+//		TreeNode root = UtilClass.convertArrayToBinaryTree(tree);
+//		System.out.println(root);
+		
+//		LC424_LongestRepeatingCharacterReplacement lc424 = new LC424_LongestRepeatingCharacterReplacement();
+//		System.out.println(lc424.characterReplacement("ABCDE", 1));
 		
 //		LC567_PermuatationInString lc567 = new LC567_PermuatationInString();
 //		System.out.println(lc567.checkInclusionMostEfficient("abc", "bbbca"));
