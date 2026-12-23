@@ -1,14 +1,18 @@
 import java.util.Arrays;
 import java.util.List;
 
+import leetcode_problems.backtracking_leetcode_problems.backtracking_lc_nc_150.LC79_WordSearch;
 import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.Interval;
 import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.LC253_MeetingRooms2;
 
 public class Main {
 	public static void main(String[] args) {
-		LC253_MeetingRooms2 lc253 = new LC253_MeetingRooms2();
-		List<Interval> intervals = Arrays.asList(new Interval(0,40), new Interval(5,10), new Interval(15,20));
-		System.out.println(lc253.minMeetingRoomsEff(intervals));
+		LC79_WordSearch lc79 = new LC79_WordSearch();
+		char[][] board = new char[][]{{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'},
+			{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}
+		};
+		String word = "AAAAAAAAAAAAAAB";
+		System.out.println(lc79.exist(board, word));
 		
 //		String[] tree = {"1","2", "3", "4", "N", "7", "N"};
 //		TreeNode root = UtilClass.convertArrayToBinaryTree(tree);
