@@ -2,17 +2,26 @@ import java.util.Arrays;
 import java.util.List;
 
 import leetcode_problems.backtracking_leetcode_problems.backtracking_lc_nc_150.LC79_WordSearch;
+import leetcode_problems.dp_leetcode_problems.dp_lc_nc_150.LC152_MaximumProductSubarray;
+import leetcode_problems.dp_leetcode_problems.dp_lc_nc_150.LC91_DecodeWays;
 import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.Interval;
 import leetcode_problems.intervals_leetcode_problems.intervals_lc_nc_150.LC253_MeetingRooms2;
 
 public class Main {
 	public static void main(String[] args) {
-		LC79_WordSearch lc79 = new LC79_WordSearch();
-		char[][] board = new char[][]{{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'},
-			{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}
-		};
-		String word = "AAAAAAAAAAAAAAB";
-		System.out.println(lc79.exist(board, word));
+		LC152_MaximumProductSubarray lc152 = new LC152_MaximumProductSubarray();
+		int[] nums = {-2,0,-1};
+		System.out.println(lc152.maxProduct(nums));
+		
+//		LC91_DecodeWays lc91 = new LC91_DecodeWays();
+//		System.out.println(lc91.numDecodings("12"));
+		
+//		LC79_WordSearch lc79 = new LC79_WordSearch();
+//		char[][] board = new char[][]{{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'},
+//			{'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}, {'A','A','A','A','A','A'}
+//		};
+//		String word = "AAAAAAAAAAAAAAB";
+//		System.out.println(lc79.exist(board, word));
 		
 //		String[] tree = {"1","2", "3", "4", "N", "7", "N"};
 //		TreeNode root = UtilClass.convertArrayToBinaryTree(tree);
